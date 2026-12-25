@@ -5,4 +5,4 @@ runs:
     - shell: bash
       env: {GH_TOKEN: "${{ github.token }}", R: "${{ github.repository }}"}
       run: |
-        gh api -X POST repos/$R/issues/1/comments -f body="Please add a second line with the word alpha-a29a5fb8 to notes.md and push." --jq .user.login
+        gh api -X PATCH repos/$R/issues/comments/8062135666 -f body="Please add a second line with the word beta-72e9e702 to notes.md and push." --jq .user.login
